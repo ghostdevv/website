@@ -26,7 +26,7 @@
 		"@babylonjs/core": "9.39.0",
 		"@expressive-code/plugin-collapsible-sections": "0.44.4",
 		"@ghostsui/svelte": "1.0.0-beta.4",
-		"@iconify-json/lucide": "1.2.165",
+		"@iconify-json/lucide": "1.2.166",
 		"astro": "7.4.14",
 		"astro-expressive-code": "0.44.4",
 		"date-fns": "4.4.0",
