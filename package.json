@@ -48,7 +48,7 @@
 		"svelte-mount": "3.0.2",
 		"svelte-reduced-motion": "2.0.0",
 		"typescript": "6.0.3",
-		"unplugin-icons": "24.0.0",
+		"unplugin-icons": "24.0.1",
 		"wrangler": "4.172.1"
 	},
 	"packageManager": "pnpm@11.2.2",
