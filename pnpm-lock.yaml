@@ -30,8 +30,8 @@ importers:
         specifier: 9.1.6
         version: 9.1.6(@types/node@26.6.11)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.109.0)(yaml@2.9.1))(esbuild@0.28.2)(sass@1.109.0)(svelte@5.60.2)(typescript@6.0.3)(yaml@2.9.1)
       '@babylonjs/core':
-        specifier: 9.39.0
-        version: 9.39.0
+        specifier: 9.40.0
+        version: 9.40.0
       '@expressive-code/plugin-collapsible-sections':
         specifier: 0.44.4
         version: 0.44.4
@@ -368,8 +368,8 @@ packages:
     resolution: {integrity: sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==}
     engines: {node: '>=6.9.0'}
 
-  '@babylonjs/core@9.39.0':
-    resolution: {integrity: sha512-tXII0dqWPRdBy2LuOrLhPWttFAkCz8rE0oiJuAOGb9gzX7UHqqbY7czJ71Jkmepgp2k66HwUSFvoUnUglmos4A==}
+  '@babylonjs/core@9.40.0':
+    resolution: {integrity: sha512-XWjjp31lrA7Oer6OmMdgoQ8Fs1Zwd9NJFhz8m4J/BX84oJ+gmzPaMQbjl2n5bQR0zwk11CFEyAleBonMw8GF3w==}
 
   '@bruits/satteri-android-arm64@0.11.7':
     resolution: {integrity: sha512-ej+1rIKs+yb6/OtcIe1SO22OXjJV0qqUopl5VNZF8Sqc/Pj4m1DXoqBQsPxW5OUYYiDUymIy6hnnn8M78VYk2w==}
@@ -3864,7 +3864,7 @@ snapshots:
       '@babel/helper-string-parser': 7.29.17
       '@babel/helper-validator-identifier': 7.29.17
 
-  '@babylonjs/core@9.39.0': {}
+  '@babylonjs/core@9.40.0': {}
 
   '@bruits/satteri-android-arm64@0.11.7':
     optional: true
